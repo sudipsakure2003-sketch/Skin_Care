@@ -1,0 +1,31 @@
+.navbar {
+  background: #1e2a47;
+  padding: 15px;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cart-link {
+  position: relative;
+}
+
+.cart-count {
+  background: #ff4081;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 50%;
+  font-size: 12px;
+  margin-left: 5px;
+}
